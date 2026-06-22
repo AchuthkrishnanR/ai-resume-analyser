@@ -1,0 +1,33 @@
+JANE SMITH
+jane.smith@email.com | (555) 987-6543 | linkedin.com/in/janesmith | github.com/janesmith
+
+PROFESSIONAL SUMMARY
+Results-driven marketing specialist with 4+ years of experience in digital marketing, campaign management, and brand development. Proven track record of increasing engagement and conversion rates through data-driven strategies.
+
+PROFESSIONAL EXPERIENCE
+Digital Marketing Manager | ABC Corp | Jan 2021 - Present
+- Developed and executed comprehensive digital marketing strategies across Google Ads, Facebook, Instagram, and LinkedIn, increasing ROI by 35%
+- Managed marketing budget of $150K+ annually, optimizing spend to reduce CPA by 28%
+- Led email marketing campaigns that increased open rates by 22% and click-through rates by 15%
+- Collaborated with sales and product teams to align marketing initiatives with business objectives
+
+Marketing Coordinator | XYZ Inc | Jun 2019 - Dec 2020
+- Created and managed social media content calendars, growing followers by 40% across all platforms
+- Implemented SEO improvements that increased organic traffic by 50% within 6 months
+- Assisted in planning and executing 10+ successful product launches
+- Generated weekly performance reports and presented insights to stakeholders
+
+EDUCATION
+Bachelor of Business Administration in Marketing
+University of State | Graduated: May 2019
+
+SKILLS
+Digital Marketing: SEO, SEM, PPC, Social Media Marketing, Email Marketing, Content Marketing
+Analytics: Google Analytics, Google Ads, Facebook Ads Manager, Tableau, Excel
+Tools: HubSpot, Mailchimp, Hootsuite, Canva, Adobe Creative Suite
+Certifications: Google Ads Certified, Google Analytics Certified, HubSpot Inbound Marketing
+
+CERTIFICATIONS
+- Google Ads Search Certification (2022)
+- Google Analytics Individual Qualification (2021)
+- HubSpot Inbound Marketing Certification (2020)
